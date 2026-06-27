@@ -1,0 +1,50 @@
+{
+  "trained_at": "2026-06-24T07:58:43.732849+00:00",
+  "dataset": "Give Me Some Credit (Kaggle)",
+  "feature_order": [
+    "RevolvingUtilizationOfUnsecuredLines",
+    "age",
+    "NumberOfTime30-59DaysPastDueNotWorse",
+    "DebtRatio",
+    "MonthlyIncome",
+    "NumberOfOpenCreditLinesAndLoans",
+    "NumberOfTimes90DaysLate",
+    "NumberRealEstateLoansOrLines",
+    "NumberOfTime60-89DaysPastDueNotWorse",
+    "NumberOfDependents",
+    "IncomeMissing",
+    "TotalPastDue",
+    "IncomePerDependent",
+    "MonthlyDebtPayment"
+  ],
+  "threshold": 0.1902981549501419,
+  "risk_bands": {
+    "low": 0.1,
+    "medium": 0.3
+  },
+  "calibration": {
+    "method": "platt",
+    "a": 1.0053417630903057,
+    "b": -1.1543631102861727
+  },
+  "best_params": {
+    "n_estimators": 400,
+    "max_depth": 5,
+    "learning_rate": 0.018350270831158266,
+    "subsample": 0.6820467093452918,
+    "colsample_bytree": 0.7686163802885038,
+    "min_child_weight": 4,
+    "gamma": 3.308851073086486,
+    "reg_alpha": 7.5349332296701474,
+    "reg_lambda": 0.015322334861668317,
+    "scale_pos_weight": 3.3084126449121936
+  },
+  "metrics": {
+    "auc_roc": 0.8684,
+    "auc_pr": 0.4014,
+    "ks": 0.583,
+    "brier": 0.0489,
+    "brier_raw": 0.0614,
+    "f1_at_threshold": 0.4433
+  }
+}

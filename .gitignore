@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data — don't commit the Kaggle CSVs
+data/
+*.csv
+
+# Working/processed notebook copies. The clean, push-ready notebook lives in
+# notebooks/credit_risk.ipynb — these Kaggle exports are just intermediates.
+models/*.ipynb
+
+# The trained model artifacts (xgb_model.json, preprocessor.json, metadata.json)
+# ARE committed so the app/demo runs out-of-the-box. They're small (~1.2 MB total).
+# Uncomment below if you'd rather keep them out of git:
+# models/*.json
+
+.DS_Store
+.env
+
+# Local tooling
+.claude/
